@@ -18,6 +18,6 @@ for index,rows in vcf.iterrows():
     gene=str(fasta.seq[max(0,pos-100):pos+100])
     blasts=NCBIWWW.qblast(program="blastn",database="nt",sequence=gene)
     b=NCBIXML.read(blasts)
-for a in b.alignments:
+    for a in b.alignments:
     print(a.title)    
     print("no of hits",len(b.alignments))
