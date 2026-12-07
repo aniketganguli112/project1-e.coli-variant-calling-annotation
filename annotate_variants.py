@@ -20,4 +20,4 @@ for index,rows in vcf.iterrows():
     b=NCBIXML.read(blasts)
     for a in b.alignments:
     print(a.title)    
-    print("no of hits",len(b.alignments))
+print("no of hits",len(b.alignments))
